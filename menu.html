@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plant Palette — Menu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><div class="logo">plant</div><div style="line-height:1"><div style="font-size:.95rem">Plant</div><div style="font-size:.78rem;color:var(--muted);margin-top:-4px">Palette</div></div></a>
+      <nav aria-label="Primary">
+        <input id="nav-toggle-3" type="checkbox" style="display:none">
+        <label for="nav-toggle-3" class="hamburger" aria-hidden="true">☰</label>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:1rem">
+    <h1 style="color:var(--accent);margin:0">Our Menus</h1>
+    <p style="color:var(--muted);margin-top:.4rem">Select location to view local availability</p>
+
+    <div class="controls" style="margin-top:.8rem">
+      <select class="select" aria-label="Select location">
+        <option>Plant Palette - ByWard Market</option>
+        <option>Plant Palette - Downtown</option>
+        <option>Plant Palette - Kanata</option>
+        <option>Plant Palette - Glebe</option>
+      </select>
+
+      <input class="search select" placeholder="Search dishes..." aria-label="Search dishes">
+      <div class="filters">
+        <button class="btn btn-ghost small">Gluten-free</button>
+        <button class="btn btn-ghost small">Nut-free</button>
+        <button class="btn btn-ghost small">Dairy-free</button>
+        <button class="btn btn-ghost small">Kids</button>
+      </div>
+    </div>
+
+    <div class="menu-grid" style="margin-top:1rem">
+      <article class="card">
+        <img src="img/placeholder.jpg" alt="Spicy Chickpea">
+        <div>
+          <h4>Spicy Chickpea Buddha Bowl</h4>
+          <p>Hearty chickpeas, greens, tahini — $15.00</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/placeholder.jpg" alt="Creamy Cashew">
+        <div>
+          <h4>Creamy Cashew Alfredo</h4>
+          <p>House pasta, cashew cream — $14.50</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/placeholder.jpg" alt="Smoky BBQ">
+        <div>
+          <h4>Smoky BBQ Jackfruit Sandwich</h4>
+          <p>Pulled jackfruit, slaw — $13.00</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/placeholder.jpg" alt="Buddha Bowl">
+        <div>
+          <h4>Buddha Bowl</h4>
+          <p>Seasonal veg, grains, dressing — $12.50</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <div>© Plant Palette <span id="year3"></span></div>
+    <div style="color:var(--muted)">catering | order | recipes | contact us</div>
+  </footer>
+
+  <script>document.getElementById('year3').textContent=(new Date()).getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plant Palette — Contact</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand"><div class="logo">plant</div><div style="line-height:1"><div style="font-size:.95rem">Plant</div><div style="font-size:.78rem;color:var(--muted);margin-top:-4px">Palette</div></div></a>
+
+      <nav aria-label="Primary">
+        <input id="nav-toggle-4" type="checkbox" style="display:none">
+        <label for="nav-toggle-4" class="hamburger" aria-hidden="true">☰</label>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:1rem">
+    <h1 style="color:var(--accent);margin:0">Contact Us</h1>
+    <p style="color:var(--muted);margin-top:.4rem">Questions, catering inquiries, or order support — send us a message.</p>
+
+    <div style="margin-top:.8rem;display:grid;grid-template-columns:1fr;gap:.8rem">
+      <div class="contact-card">
+        <form onsubmit="alert('Demo form — replace action with backend');return false;">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" class="input" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" type="email" class="input" required>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message"></textarea>
+          </div>
+
+          <div style="display:flex;justify-content:flex-end">
+            <button class="btn btn-primary" type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+
+      <div style="color:var(--muted)">
+        <strong>Or email us</strong>
+        <div>hello@plantpalette.example</div>
+        <div style="margin-top:.6rem"><strong>Phone</strong><div>0123-456-789</div></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <div>© Plant Palette <span id="year4"></span></div>
+    <div style="color:var(--muted)">Follow us: @plantpalette</div>
+  </footer>
+
+  <script>document.getElementById('year4').textContent=(new Date()).getFullYear();</script>
+</body>
+</html>
